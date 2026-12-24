@@ -22,8 +22,8 @@ Executed interactions: both main tabs; experiment table checkbox row selection a
 
 AppTest additionally exercises the experiment/status empty intersection, device segment selection and the isolated diagnostic. It does not replace the browser layout inspection. Keyboard-friendly controls use Streamlit’s standard components; a formal assistive-technology accessibility audit was not performed.
 
-## Remaining environment checks
+## CI and hosting checks
 
-The GitHub workflow runs dependency consistency, lint/format, compilation, tests and a compact end-to-end pipeline on Linux after publishing. Remote CI status is not claimed until that run completes. A Dockerfile is supplied, but a Docker engine is unavailable in the local environment, so a container build/run has not been executed. Streamlit Community Cloud deployment has not been performed; [HOSTING](HOSTING.md) provides the manual steps.
+The GitHub workflow runs dependency consistency, lint/format, compilation, tests and a compact end-to-end pipeline on Linux after publishing. See [the GitHub workflow runs](https://github.com/Enamul22/PlayLab-GameAnalytics-Experimentation/actions/workflows/checks.yml) for Linux execution records. A Dockerfile is supplied, but a Docker engine is unavailable in the local environment, so a container build/run has not been executed. Streamlit Community Cloud deployment has not been performed; [HOSTING](HOSTING.md) provides the manual steps.
 
 Synthetic data cannot validate real-game instrumentation, causal assumptions or actual release impact. Source manifests cannot detect missing emission upstream. Missing-duration playtime is descriptive with explicit available/assigned counts. Exploratory intervals are unadjusted. Benchmarks report the observed incremental overhead rather than claiming a speedup.

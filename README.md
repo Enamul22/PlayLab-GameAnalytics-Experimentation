@@ -1,5 +1,7 @@
 # PlayLab — Game Analytics & Experimentation
 
+[![Validate PlayLab](https://github.com/Enamul22/PlayLab-GameAnalytics-Experimentation/actions/workflows/checks.yml/badge.svg)](https://github.com/Enamul22/PlayLab-GameAnalytics-Experimentation/actions/workflows/checks.yml)
+
 **Did a gameplay change improve the experience enough to release it?** PlayLab connects gameplay events, tested analytical tables and fixed-horizon experiment evidence to a clear release recommendation.
 
 Aster Trail is a fictional casual mobile puzzle game with short levels, onboarding and daily rewards. All data and results here are **synthetic simulations**, covering **1 January–31 March 2026**, with a final data cutoff of **31 March 2026, 23:59:59 UTC**.
