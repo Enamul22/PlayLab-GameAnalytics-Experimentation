@@ -1,0 +1,17 @@
+*
+!app.py
+!pyproject.toml
+!requirements.txt
+!requirements.lock
+!src/
+!src/**
+!.streamlit/
+!.streamlit/config.toml
+!data/
+!data/**
+!dbt/
+!dbt/**
+dbt/target/
+dbt/logs/
+**/__pycache__/
+**/*.egg-info/

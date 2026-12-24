@@ -1,0 +1,134 @@
+{
+  "seed": 91822,
+  "method": "Newcombe/Wilson difference intervals; fixed policy",
+  "scenarios": [
+    {
+      "scenario": "A/A",
+      "true_retention_effect": 0,
+      "true_crash_effect": 0,
+      "repetitions": 3000,
+      "mean_estimated_effect": -0.0001632666666666665,
+      "coverage": 0.9486666666666667,
+      "coverage_mc95": [
+        0.9401804389731785,
+        0.956005340770629
+      ],
+      "interval_excludes_zero": 0.051333333333333335,
+      "exclusion_mc95": [
+        0.043994659229371014,
+        0.05981956102682148
+      ],
+      "decisions": {
+        "Inconclusive": 2870,
+        "Keep current version": 75,
+        "Recommend rollout": 55
+      }
+    },
+    {
+      "scenario": "Useful benefit",
+      "true_retention_effect": 0.03,
+      "true_crash_effect": 0,
+      "repetitions": 3000,
+      "mean_estimated_effect": 0.029920866666666667,
+      "coverage": 0.949,
+      "coverage_mc95": [
+        0.940537532941486,
+        0.9563140609031713
+      ],
+      "interval_excludes_zero": 0.9983333333333333,
+      "exclusion_mc95": [
+        0.9961041847113639,
+        0.9992878960590612
+      ],
+      "decisions": {
+        "Recommend rollout": 2162,
+        "Inconclusive": 838
+      }
+    },
+    {
+      "scenario": "Negligible benefit",
+      "true_retention_effect": 0.002,
+      "true_crash_effect": 0,
+      "repetitions": 3000,
+      "mean_estimated_effect": 0.0020419,
+      "coverage": 0.947,
+      "coverage_mc95": [
+        0.938396326556235,
+        0.9544603826833236
+      ],
+      "interval_excludes_zero": 0.059666666666666666,
+      "exclusion_mc95": [
+        0.05174044596227689,
+        0.06871912681516018
+      ],
+      "decisions": {
+        "Inconclusive": 2862,
+        "Recommend rollout": 99,
+        "Keep current version": 39
+      }
+    },
+    {
+      "scenario": "Retention harm",
+      "true_retention_effect": -0.03,
+      "true_crash_effect": 0,
+      "repetitions": 3000,
+      "mean_estimated_effect": -0.02992076666666667,
+      "coverage": 0.9543333333333334,
+      "coverage_mc95": [
+        0.9462642272699334,
+        0.9612403921883205
+      ],
+      "interval_excludes_zero": 0.999,
+      "exclusion_mc95": [
+        0.9970638561911638,
+        0.9996598527809608
+      ],
+      "decisions": {
+        "Keep current version": 2997,
+        "Inconclusive": 3
+      }
+    },
+    {
+      "scenario": "Crash trade-off",
+      "true_retention_effect": 0.025,
+      "true_crash_effect": 0.02,
+      "repetitions": 3000,
+      "mean_estimated_effect": 0.025120233333333332,
+      "coverage": 0.9506666666666667,
+      "coverage_mc95": [
+        0.942324406712057,
+        0.9578562576368491
+      ],
+      "interval_excludes_zero": 0.9793333333333333,
+      "exclusion_mc95": [
+        0.9735959758700791,
+        0.9838447011519084
+      ],
+      "decisions": {
+        "Keep current version": 3000
+      }
+    },
+    {
+      "scenario": "Uncertain guardrail",
+      "true_retention_effect": 0.025,
+      "true_crash_effect": 0.003,
+      "repetitions": 3000,
+      "mean_estimated_effect": 0.02493483333333333,
+      "coverage": 0.949,
+      "coverage_mc95": [
+        0.940537532941486,
+        0.9563140609031713
+      ],
+      "interval_excludes_zero": 0.9806666666666667,
+      "exclusion_mc95": [
+        0.975089683015807,
+        0.9850142504095797
+      ],
+      "decisions": {
+        "Inconclusive": 2340,
+        "Recommend rollout": 642,
+        "Keep current version": 18
+      }
+    }
+  ]
+}

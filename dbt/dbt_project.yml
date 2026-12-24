@@ -1,0 +1,9 @@
+name: playlab
+version: '1.0.0'
+config-version: 2
+profile: playlab
+model-paths: [models]
+test-paths: [tests]
+models:
+  playlab:
+    +materialized: table

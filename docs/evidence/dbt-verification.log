@@ -1,0 +1,54 @@
+00:50:09  Running with dbt=1.12.8
+00:50:09  Registered adapter: duckdb=1.12.0
+00:50:09  Found 3 models, 18 data tests, 3 sources, 530 macros
+00:50:09
+00:50:09  Concurrency: 2 threads (target='local')
+00:50:09
+00:50:09  1 of 21 START sql view model main.stg_events ................................... [RUN]
+00:50:09  2 of 21 START test source_not_null_raw_assignments_assigned_at ................. [RUN]
+00:50:10  2 of 21 PASS source_not_null_raw_assignments_assigned_at ....................... [PASS in 0.05s]
+00:50:10  3 of 21 START test source_not_null_raw_assignments_player_id ................... [RUN]
+00:50:10  1 of 21 OK created sql view model main.stg_events .............................. [OK in 0.07s]
+00:50:10  4 of 21 START test source_not_null_raw_players_installed_at .................... [RUN]
+00:50:10  3 of 21 PASS source_not_null_raw_assignments_player_id ......................... [PASS in 0.02s]
+00:50:10  5 of 21 START test source_not_null_raw_players_player_id ....................... [RUN]
+00:50:10  4 of 21 PASS source_not_null_raw_players_installed_at .......................... [PASS in 0.02s]
+00:50:10  6 of 21 START test source_relationships_raw_assignments_player_id__player_id__source_raw_players_  [RUN]
+00:50:10  5 of 21 PASS source_not_null_raw_players_player_id ............................. [PASS in 0.02s]
+00:50:10  7 of 21 START test source_unique_raw_assignments_player_id ..................... [RUN]
+00:50:10  7 of 21 PASS source_unique_raw_assignments_player_id ........................... [PASS in 0.02s]
+00:50:10  8 of 21 START test source_unique_raw_players_player_id ......................... [RUN]
+00:50:10  6 of 21 PASS source_relationships_raw_assignments_player_id__player_id__source_raw_players_  [PASS in 0.03s]
+00:50:10  9 of 21 START test accepted_values_stg_events_event_name__session_start__session_end__tutorial_start__tutorial_complete__level_start__level_complete__reward_claim__crash__heartbeat  [RUN]
+00:50:10  8 of 21 PASS source_unique_raw_players_player_id ............................... [PASS in 0.04s]
+00:50:10  10 of 21 START test not_null_stg_events_event_id ............................... [RUN]
+00:50:10  10 of 21 PASS not_null_stg_events_event_id ..................................... [PASS in 0.02s]
+00:50:10  11 of 21 START test not_null_stg_events_player_id .............................. [RUN]
+00:50:10  9 of 21 PASS accepted_values_stg_events_event_name__session_start__session_end__tutorial_start__tutorial_complete__level_start__level_complete__reward_claim__crash__heartbeat  [PASS in 0.07s]
+00:50:10  12 of 21 START test relationships_stg_events_player_id__player_id__source_raw_players_  [RUN]
+00:50:10  11 of 21 PASS not_null_stg_events_player_id .................................... [PASS in 0.02s]
+00:50:10  13 of 21 START test unique_stg_events_event_id ................................. [RUN]
+00:50:10  12 of 21 PASS relationships_stg_events_player_id__player_id__source_raw_players_  [PASS in 0.06s]
+00:50:10  13 of 21 PASS unique_stg_events_event_id ....................................... [PASS in 0.11s]
+00:50:10  14 of 21 START sql incremental model main.player_day ........................... [RUN]
+00:50:11  14 of 21 OK created sql incremental model main.player_day ...................... [OK in 1.21s]
+00:50:11  15 of 21 START test not_null_player_day_player_id .............................. [RUN]
+00:50:11  16 of 21 START test not_null_player_day_sessions ............................... [RUN]
+00:50:11  16 of 21 PASS not_null_player_day_sessions ..................................... [PASS in 0.02s]
+00:50:11  15 of 21 PASS not_null_player_day_player_id .................................... [PASS in 0.02s]
+00:50:11  17 of 21 START sql table model main.experiment_player .......................... [RUN]
+00:50:11  17 of 21 OK created sql table model main.experiment_player ..................... [OK in 0.24s]
+00:50:11  18 of 21 START test accepted_values_experiment_player_variant__control__treatment  [RUN]
+00:50:11  19 of 21 START test invariants ................................................. [RUN]
+00:50:11  18 of 21 PASS accepted_values_experiment_player_variant__control__treatment .... [PASS in 0.02s]
+00:50:11  20 of 21 START test not_null_experiment_player_player_id ....................... [RUN]
+00:50:11  20 of 21 PASS not_null_experiment_player_player_id ............................. [PASS in 0.02s]
+00:50:11  21 of 21 START test unique_experiment_player_player_id ......................... [RUN]
+00:50:11  21 of 21 PASS unique_experiment_player_player_id ............................... [PASS in 0.03s]
+00:50:11  19 of 21 PASS invariants ....................................................... [PASS in 0.14s]
+00:50:12
+00:50:12  Finished running 1 incremental model, 1 table model, 18 data tests, 1 view model in 0 hours 0 minutes and 2.40 seconds (2.40s).
+00:50:12
+00:50:12  Completed successfully
+00:50:12
+00:50:12  Done. PASS=21 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=21

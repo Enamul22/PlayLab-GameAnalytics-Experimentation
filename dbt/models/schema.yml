@@ -1,0 +1,51 @@
+version: 2
+models:
+  - name: stg_events
+    columns:
+      - name: event_id
+        data_tests: [unique, not_null]
+      - name: player_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: "source('raw', 'players')", field: player_id}
+      - name: event_name
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [session_start, session_end, tutorial_start, tutorial_complete, level_start, level_complete, reward_claim, crash, heartbeat]
+  - name: player_day
+    columns:
+      - name: player_id
+        data_tests: [not_null]
+      - name: sessions
+        data_tests: [not_null]
+  - name: experiment_player
+    columns:
+      - name: player_id
+        data_tests: [unique, not_null]
+      - name: variant
+        data_tests:
+          - accepted_values:
+              arguments: {values: [control, treatment]}
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: players
+        columns:
+          - name: player_id
+            data_tests: [unique, not_null]
+          - name: installed_at
+            data_tests: [not_null]
+      - name: assignments
+        columns:
+          - name: player_id
+            data_tests:
+              - unique
+              - not_null
+              - relationships:
+                  arguments: {to: "source('raw', 'players')", field: player_id}
+          - name: assigned_at
+            data_tests: [not_null]
+      - name: events

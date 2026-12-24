@@ -1,0 +1,7 @@
+playlab:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('PLAYLAB_DB') }}"
+      threads: 2

@@ -1,0 +1,15 @@
+{
+  "retention_effects": [
+    0.035,
+    0.002,
+    0.025
+  ],
+  "crash_baseline": 0.025,
+  "animation_low_device_crash_effect": 0.035,
+  "animation_other_crash_effect": 0.002,
+  "tutorial": [
+    0.84,
+    0.93
+  ],
+  "missing_session_end_probability": 0.008
+}

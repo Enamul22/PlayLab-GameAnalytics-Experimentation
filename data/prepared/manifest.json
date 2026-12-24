@@ -1,0 +1,13 @@
+{
+  "diagnostic.json": "336cefb779192973b386a9ce2cc00891836ff39bd8e03ce71a741f9353f5d290",
+  "provisional/reports.json": "f93a0ad0cd563c8440704169227f485606b8d8ada8adc3851d970fcd0f469522",
+  "provisional/coverage.parquet": "16908f125314c10ffaeb4218b22829d3a0661ebe9ce7d401d906dc3b421fff57",
+  "provisional/player_day.parquet": "c7d27594a794260125ec1d9c56be5927c7d9330ed7ac68e07a0bc19aaf02dc23",
+  "provisional/experiment_player.parquet": "cae6c43c5503600d4d2e2918cf91941ef83b45d190c1a2ee19791657736dc52b",
+  "provisional/experiment_results.parquet": "6b0ea8cde80605d1332c055633c2f1bafd4d89f5c5c6bc6ac671dab309965cac",
+  "final/reports.json": "2c52de926582730eaf24b64cea35e56b675154e0f87d7d785a68f172233c1f17",
+  "final/coverage.parquet": "92038ef1ea493c891d03b7d8a077d74a647a916b4ffb4ee4fb393509ba70c7ed",
+  "final/player_day.parquet": "e696b45c5be31c98c11ddb10031a4e9ecaf9299576b28c9578780fe3f979a491",
+  "final/experiment_player.parquet": "bb5d5ac61db4b65e9bbf7fa523382ee62ebec62077d0b4f5d98a38d4781cc188",
+  "final/experiment_results.parquet": "7348656072deba9eec8e87da4a6bee6823dec161ee3d18c22b2ead3ba9c0ac14"
+}

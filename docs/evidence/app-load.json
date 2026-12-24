@@ -1,0 +1,23 @@
+{
+  "environment": "macOS-27.2.1-arm64-arm-64bit",
+  "method": "Three independent AppTest sessions in one process, first application-data cache cold; later sessions warm. Includes script execution, excludes browser download/render and server startup.",
+  "seconds": [
+    0.4041335420042742,
+    0.13372608300414868,
+    0.13132487499387935
+  ],
+  "prepared_files": {
+    "diagnostic.json": 58273,
+    "manifest.json": 1116,
+    "provisional/reports.json": 58613,
+    "provisional/coverage.parquet": 1351,
+    "provisional/player_day.parquet": 5847447,
+    "provisional/experiment_player.parquet": 602469,
+    "provisional/experiment_results.parquet": 5143,
+    "final/reports.json": 58673,
+    "final/coverage.parquet": 1398,
+    "final/player_day.parquet": 6631259,
+    "final/experiment_player.parquet": 592632,
+    "final/experiment_results.parquet": 5142
+  }
+}
